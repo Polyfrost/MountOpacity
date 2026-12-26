@@ -12,15 +12,15 @@ public class MountOpacityConfig extends Config {
     }
 
     @Slider(
-        title = "Ridden Horse Opacity (%)",
-        description = "Change the opacity of the horse you're currently riding for visibility.",
+        title = "mountopacity.config.ridden-horse-opacity",
+        description = "mountopacity.config.ridden-horse-opacity.description",
         min = 0F, max = 100
     )
     public int riddenHorseOpacity = 100;
 
     @Slider(
-        title = "Ridden Pig Opacity (%)",
-        description = "Change the opacity of the pig you're currently riding for visibility.",
+        title = "mountopacity.config.ridden-pig-opacity",
+        description = "mountopacity.config.ridden-pig-opacity.description",
         min = 0F, max = 100
     )
     public int riddenPigOpacity = 100;
