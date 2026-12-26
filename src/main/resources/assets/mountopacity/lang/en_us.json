@@ -1,0 +1,6 @@
+{
+  "mountopacity.config.ridden-horse-opacity": "Ridden Horse Opacity (%)",
+  "mountopacity.config.ridden-horse-opacity.description": "Change the opacity of the horse you're currently riding for visibility.",
+  "mountopacity.config.ridden-pig-opacity": "Ridden Pig Opacity (%)",
+  "mountopacity.config.ridden-pig-opacity.description": "Change the opacity of the pig you're currently riding for visibility."
+}

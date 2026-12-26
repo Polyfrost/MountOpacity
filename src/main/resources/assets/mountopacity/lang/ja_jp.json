@@ -1,0 +1,6 @@
+{
+  "mountopacity.config.ridden-horse-opacity": "騎乗中の馬の不透明度 (%)",
+  "mountopacity.config.ridden-horse-opacity.description": "視認性を上げるため、今乗っている馬の不透明度を変更します。",
+  "mountopacity.config.ridden-pig-opacity": "騎乗中のブタの不透明度 (%)",
+  "mountopacity.config.ridden-pig-opacity.description": "視認性を上げるため、今乗っているブタの不透明度を変更します。"
+}
